@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acróstico</title>
+</head>
+<body>
+    <div class="contenedor">
+        <h2>Acróstico</h2>
+        <label for="cantidad">Cantidad de letras</label>
+        <input type="number" id="cantidad" min="1" value="3">
+        <button onclick="generarcasillas()">Crear casillas</button>
+        <div id="contenedorCasillas"></div>
+        <button onclick="acrostico()">Mostrar acróstico</button>
+        <div id="resultado"></div>
+    </div>
+
+    <script src="funciones.js"></script>
+</body>
+</html>
